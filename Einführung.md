@@ -1,5 +1,6 @@
 Das Tool soll den gesamten Workflow für Lehrbeauftragte an der Goethe-Universität abbilden.
 
+## Rollen
 Es gibt vier Rollen:
 
 * Admin (kontrolliert die Anwendung)
