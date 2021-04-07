@@ -1,1 +1,1 @@
-Made with love by JH-WebWorks
+Footer
